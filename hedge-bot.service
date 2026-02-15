@@ -1,0 +1,14 @@
+[Unit]
+Description=Discord Hedge Bot
+After=network.target
+
+[Service]
+Type=simple
+User=luxinterior
+WorkingDirectory=/home/luxinterior/.openclaw/workspace
+ExecStart=/usr/bin/python3 /home/luxinterior/.openclaw/workspace/discord_hedge_bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
